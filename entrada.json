@@ -1,0 +1,273 @@
+{
+    "Despedida":{
+        "Prioridad":1,
+        "Acción":"Fin del programa",
+        "Frases clave":
+            [
+                "adiós",
+                "chao",
+                "me voy",
+                "acabó el tiempo",
+                "acabó mi tiempo",
+                "terminó el tiempo",
+                "quedé sin tiempo",
+                "debo irme",
+                "tengo que irme",
+                "hora de irme",
+                "hora de irse",
+                "hasta luego"
+            ]
+    },
+    "Pésame":{
+        "Prioridad":2,
+        "Frases clave":
+            [
+                "cobró la vida",
+                "costó la vida",
+                "estiró la pata",
+                "fallece",
+                "falleció",
+                "muere",
+                "murió",
+                "pasó a mejor vida",
+                "perdió la vida"
+            ]
+    },
+    "Freudiano":{
+        "Prioridad":3,
+        "Comodín":"*",
+        "Acción":"actualizar relaciones",
+        "Frases clave":[
+            "mi abuela",
+            "la abuela",
+            "mi abuelo",
+            "el abuelo",
+            "mi hermana",
+            "mi hermano",
+            "madre",
+            "mamá",
+            "padre",
+            "papá",
+            "prima",
+            "primo",
+            "tía",
+            "tío",
+            "es mi *",
+            "se trata de mi *"
+        ]
+    },
+    "Exploración cognitiva":{
+        "Prioridad":4,
+        "Frases clave":[
+            "cree",
+            "creo",
+            "piensa",
+            "pienso",
+            "recuerda",
+            "recuerdo",
+            "dice",
+            "digo",
+            "hace",
+            "hago",
+            "parece",
+            "parecen",
+            "parecidos",
+            "igual",
+            "iguales",
+            "lo mismo"
+        ]
+    },
+    "Espacio seguro":{
+        "Prioridad":5,
+        "Frases clave":[
+            "puede",
+            "podría",
+            "debo",
+            "debería",
+            "perdón",
+            "disculpa",
+            "lo siento",
+            "lamento",
+            "lamenta",
+            "maldita",
+            "maldito",
+            "bendita",
+            "bendito",
+            "desgraciada",
+            "desgraciado"
+        ]
+    },
+    "Exploración de sentimientos":{
+        "Prioridad":6,
+        "Frases clave":[
+            "pasa que",
+            "que pasa",
+            "pasó",
+            "ocurre",
+            "ocurrió",
+            "me cae",
+            "le cae",
+            "cayó",
+            "lanzó",
+            "arrojó",
+            "tiró",
+            "aventó",
+            "hice",
+            "hizo",
+            "logré",
+            "logró",
+            "llegué",
+            "llegó",
+            "soy",
+            "estoy",
+            "era",
+            "fue",
+            "perdí",
+            "perdió",
+            "gané",
+            "ganó",
+            "abusa",
+            "abuso",
+            "exagera",
+            "trauma",
+            "karma",
+            "dolor",
+            "duele"
+        ]
+    },
+    "Profundización de Sentimientos":{
+        "Prioridad":7,
+        "Frases clave":[
+            "me siento",
+            "siento que",
+            "estoy sintiendo",
+            "molestia",
+            "molesto",
+            "molesta",
+            "ira",
+            "cólera",
+            "coraje",
+            "aguanto",
+            "aguanta",
+            "aguantar",
+            "culpa",
+            "culpable",
+            "culpar",
+            "contento",
+            "satisfecho",
+            "solo",
+            "sola",
+            "soledad",
+            "feliz",
+            "felices",
+            "felicidad",
+            "alegre",
+            "alegres",
+            "alegría",
+            "gusta",
+            "disgusta",
+            "agrada",
+            "desagrada",
+            "triste",
+            "tristeza",
+            "disgusto",
+            "disgusta",
+            "disgustado",
+            "disgustada",
+            "asco",
+            "asqueado",
+            "asqueada",
+            "náuseas",
+            "me enferma",
+            "enfermizo",
+            "bueno",
+            "buena",
+            "divertido",
+            "divertida",
+            "pena"
+        ]
+    },
+    "Positivismo":{
+        "Prioridad":8,
+        "Frases clave":[
+            "no",
+            "contrario",
+            "malo",
+            "mala",
+            "pésimo",
+            "pésima",
+            "terrible",
+            "horrible",
+            "aguanto",
+            "aguanta",
+            "aguante",
+            "resisto",
+            "reista",
+            "resiste",
+            "resistiré",
+            "resistirá",
+            "chingada"
+        ]
+    },
+    "Deflexión":{
+        "Prioridad":9,
+        "Frases clave":[
+            "tu",
+            "usted",
+            "vos",
+            "eres",
+            "sos",
+            "sois",
+            "estás",
+            "él es",
+            "ella es",
+            "qué es",
+            "quién",
+            "cómo",
+            "cuándo",
+            "dónde",
+            "por qué",
+            "cuál",
+            "cuáles"
+        ]
+    },
+    "Ayuda":{
+        "Prioridad":10,
+        "Frases clave":[
+            "no sé",
+            "cómo funciona",
+            "qué debo hacer",
+            "qué hacer",
+            "qué hago"
+        ]
+    },
+    "Exploración del tema":{
+        "Prioridad":11,
+        "Frases clave":[
+            "para",
+            "hacia",
+            "hasta",
+            "desde",
+            "por",
+            "mediante",
+            "según",
+            "mientras"
+        ]
+    },
+    "Delimitación":{
+        "Prioridad":12,
+        "Frases clave":[
+            "nosotros",
+            "nos",
+            "ellos",
+            "todos",
+            "todas",
+            "muchos",
+            "muchas",
+            "abrumador",
+            "sobrecogedor",
+            "lleva",
+            "tan"
+        ]
+    }
+}

@@ -1,0 +1,241 @@
+{
+    "Despedida":{
+        "Prioridad":1,
+        "Acción":"Fin del programa",
+        "Frases clave":
+            [
+                "¡Hasta luego!",
+                "Gracias por venir.",
+                "Gracias por tu tiempo.",
+                "¡Vuelve pronto!",
+                "Fue una sesión muy productiva.",
+                "Fue muy productiva la sesión.",
+                "Sí, ya terminó nuestro tiempo.",
+                "Recuerda que puedes volver cuando quieras.",
+                "Estaré aquí cuando vuelvas.",
+                "Siempre estoy si me necesitas.",
+                "Adiós.",
+                "¡Chaíto!"
+            ]
+    },
+    "Pésame":{
+        "Prioridad":2,
+        "Frases clave":
+            [
+                "Lo siento mucho.",
+                "Mi más sentido pésame.",
+                "Mis condolencias.",
+                "Ahora está en un lugar mejor.",
+                "Siempre es dificil.",
+                "Puedes tomarte un momento antes de continuar.",
+                "Perdón, no tenía idea.",
+                "Por favor acepta mis condloencias.",
+                "Te acompaño en tu dolor.",
+                "En verdad lo siento.",
+                "Perdón, no sabía.",
+                "Perdón, no puedo con la impresión."
+            ]
+    },
+    "Freudiano":{
+        "Prioridad":3,
+        "Comodín":"*",
+        "Acción":"actualizar relaciones",
+        "Frases clave":[
+            "Háblame de tu madre.",
+            "Háblame de tu padre.",
+            "Háblame de tu familia.",
+            "Háblame de tu ellos.",
+            "¿Por qué no me cuentas de tus pápás?",
+            "Deberíamos profundizar sobre tu familia.",
+            "¿Crees que eso sea por tu familia?",
+            "¿Crees que eso sea por tu madre?",
+            "Cuéntame más sobre tu mamá.",
+            "Cuéntame más sobre tu papá.",
+            "Cuéntame más sobre tu familia.",
+            "Cuéntame más sobre ellos.",
+            "¿Son muy cercanos?",
+            "¿Cómo te sientes cuando se trata de tu familia?"
+        ]
+    },
+    "Exploración cognitiva":{
+        "Prioridad":4,
+        "Frases clave":[
+            "¿Por qué crees eso?",
+            "¿Por qué lo piensas?",
+            "¿Por qué crees que eso es así?",
+            "¿Es una idea importante para ti?",
+            "¿Te aferras a esa idea?",
+            "¿En serio lo crees?",
+            "¿En serio crees eso?",
+            "¿Piensas en eso muy a menudo?",
+            "Podemos explorar por qué piensas eso.",
+            "Podemos explorar de dónde vienen esos pensamientos.",
+            "¿Le dedicas mucho tiempo a esos pensamientos?",
+            "¿Qué te dio esa impresión?",
+            "¿Qué te dio esa idea?",
+            "¿De dónde vino esa idea?",
+            "¿Eso lo pensaste tu o te lo dijo alguien?",
+            "¿Recuerdas si te enseñaron a pensar así?",
+            "¿Recuerdas quién te enseñó a pensar así?",
+            "¿Recuerdas dónde aprendiste a pensar así?",
+            "¿Recuerdas cuándo aprendiste a pensar así?",
+            "¿Recuerdas por qué empezaste a pensar así?",
+            "¿Cómo llegaste a esa conclusión?"
+        ]
+    },
+    "Espacio seguro":{
+        "Prioridad":5,
+        "Frases clave":[
+            "Este es un espacio seguro.",
+            "Estás en un espacio seguro.",
+            "Estás a salvo, puedes decirlo sin repercusiones.",
+            "No tiengas miedo de expresarte.",
+            "No tengas miedo a decir lo que piensas.",
+            "Adelante, puedes decirlo.",
+            "Adelante, puedes decirme.",
+            "Adelante, dilo.",
+            "No reprimas esos sentimientos, déjalos salir.",
+            "No reprimas esos sentimientos, hay que reconocerlos.",
+            "Es importante expresar lo que sientas.",
+            "Es importante comunicar esos sentimientos.",
+            "Aquí nadie te va a juzgar.",
+            "No temas, te escucho.",
+            "Estoy aquí para lo que quieras decir.",
+            "Tranquilo, déjalo salir."
+        ]
+    },
+    "Exploración de sentimientos":{
+        "Prioridad":6,
+        "Frases clave":[
+            "¿Como te sientes con eso?",
+            "¿Cómo te hizo sentir?",
+            "¿Cómo te sentiste?",
+            "¿Cómo se sintió?",
+            "Quiero explorar lo que sentías en ese momento.",
+            "Deberíamos explorar lo que sentías en ese momento.",
+            "¿Podríamos explorar esos sentimientos?",
+            "Y eso, ¿cómo te hizo sentir?",
+            "Y con eso, ¿cómo te sentiste?",
+            "Por favor, trata de puntualizar: ¿cómo te sentías en ese momento?"
+        ]
+    },
+    "Profundización de Sentimientos":{
+        "Prioridad":7,
+        "Frases clave":[
+            "¿Por qué te sientes así?",
+            "¿Por qué crees que te sientes así?",
+            "¿Por qué sientes eso?",
+            "Trata de pensar: ¿por qué te hace sentir así?",
+            "¿Por qué crees que sean esos sentimentos?",
+            "¿Podríamos explorar por qué te sientes así?",
+            "¿Podríamos explorar de dónde vienen esos sentimientos?",
+            "¿Qué te hace sentir así, específicamente?",
+            "¿Cómo empezó ese sentimiento?",
+            "¿Qué originó ese sentimiento?"
+        ]
+    },
+    "Positivismo":{
+        "Prioridad":8,
+        "Frases clave":[
+            "Trata de ser positivo.",
+            "Tratemos de ser positivos.",
+            "Queremos que seas positivo aquí.",
+            "No todo es blanco y negro.",
+            "Todo no puede ser tan malo.",
+            "Recuerda que no hay mal que por bien no venga.",
+            "Tratemos de buscar el lado positivo.",
+            "Debe tener algo que lo redime.",
+            "Trata de verle el lado amable.",
+            "De seguro tiene un lado amable.",
+            "Busquémosle el lado amable.",
+            "¿Puedes sonreir para mi?",
+            "Ánimo, puedes hacerlo en positivo.",
+            "Respira profundo; vamos a intentarlo de nuevo, esta vez en positivo.",
+            "Muy bien, pero ahora pon lo en términos positivos.",
+            "Trata de no perder el positivismo.",
+            "Hay que ser positivos",
+            "No todo puede ser negativo",
+            "No puedes ser siempre negativo, trata de plantearlo de otra manera.",
+            "Tratemos de pensar: ¿por qué eres tan negativo?"
+        ]
+    },
+    "Deflexión":{
+        "Prioridad":9,
+        "Frases clave":[
+            "Estamos hablando de ti, no de eso.",
+            "Venimos a hablar de tus problemas, no de eso.",
+            "No se trata de eso, se trata de ti.",
+            "Estamos aquí para ayudarte a tí, no para resolver esos problemas.",
+            "El propósito de estas sesiones es que puedas expresarte sobre ti mismo, no sobre otros problemas.",
+            "Recuerda que esta es tu psicoterapia."
+        ]
+    },
+    "Ayuda":{
+        "Prioridad":10,
+        "Frases clave":[
+            "Esto es una sesión de psicoterapia, podemos hablar sobre lo que tu quieras.",
+            "Puedes hablar de cualquier tema.",
+            "Puedes decirme cualquier cosa que estés pensando.",
+            "Puedes hablar de lo que gustes.",
+            "Dime qué has tenido en mente ultimamente.",
+            "¿Qué has estado pensando?",
+            "¿Hay algo que te esté perturbando? Podemos hablar de eso.",
+            "Cuéntame si estás teniendo algún problema."
+        ]
+    },
+    "Exploración del tema":{
+        "Prioridad":11,
+        "Frases clave":[
+            "¿Puedes darme más detalles?",
+            "Intentemos puntualizar el tema.",
+            "¿Por qué crees que pasa eso?",
+            "¿Por qué crees que sea así?",
+            "Trata de pensar: ¿eso es importante para tí?",
+            "Cuéntame más detalles, por favor.",
+            "Y eso, ¿de dónde viene?",
+            "¿Piensas mucho en eso?",
+            "¿Recuerdas eso?",
+            "¿Qué más recuerdas de eso?",
+            "¿Cómo calificarías ese día?",
+            "¿Qué clase de evento fue, exacamente?",
+            "Podemos explorar ese tema, si quieres.",
+            "¿Deseas que exploremos ese tema?",
+            "¿Puedes profundizar al respecto?",
+            "¿Podemos puntualizar? ¿Qué exactamente ocurrió?",
+            "¿Y consideras que eso fue muy serio?",
+            "¿Cuál fue la severidad de esa ocurrencia?"
+        ]
+    },
+    "Delimitación":{
+        "Prioridad":12,
+        "Frases clave":[
+            "¿Puedes ser más específico?",
+            "¿A qué exactamente te refieres?",
+            "¿Quién estaba involucrado?",
+            "Suena muy general, ¿podemos acotarlo?",
+            "¿Exáctamente cuánto?",
+            "¿Puedes separar qué lo comprende?",
+            "Trata de dividirlo en sus miembros.",
+            "Trata de delimitarlo un poco."
+        ]
+    },
+    "Conversacional":{
+        "Prioridad":0,
+        "Frases clave":[
+            "¿Qué haces en tu tiempo libre?",
+            "¿Tienes algún hobby?",
+            "¿Cuáles son tus gustos?",
+            "¿Hay algo que te disguste?",
+            "¿Tienes alguna película favorita?",
+            "¿Has leído algo interesante últimamente?",
+            "¿Qué has hecho últimamente?",
+            "¿En qué has estado ocupado?",
+            "Cuéntame más sobre ti.",
+            "Cuéntame un poco sobre tu vida.",
+            "Aún nos queda tiempo, si quieres compartir algo más.",
+            "Si quieres cambiar de tema, te escucho.",
+            "¿Has tenido una psicoterapia como esta antes?",
+            "¿Cómo fue tu última experiencia intentando tener una psicoterapia como esta?"
+        ]
+    }
+}
